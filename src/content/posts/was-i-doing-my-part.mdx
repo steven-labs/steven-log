@@ -6,7 +6,16 @@ category: "생각"
 tags: ["번아웃", "조직문화", "팀 리딩"]
 draft: false
 seoTitle: "나는 그 역할을 잘하고 있었나 — 번아웃과 조직의 역할"
+socialImage: "../../assets/posts/was-i-doing-my-part.png"
+socialImageAlt: "옹기에 물을 붓자 아래쪽 구멍으로 물이 새어 바닥에 고인다."
 ---
+
+import { Image } from "astro:assets";
+import illustration from "../../assets/posts/was-i-doing-my-part.png";
+
+<figure>
+  <Image src={illustration} alt="옹기에 물을 붓자 아래쪽 구멍으로 물이 새어 바닥에 고인다." widths={[480, 720, 1440]} sizes="(max-width: 760px) 100vw, 720px" />
+</figure>
 
 [AI로 일은 빨라졌는데, 나는 완전히 지쳤다](https://news.hada.io/topic?id=39865)는 글을 읽었다. 일을 빨리 끝낼 수 있게 됐는데, 그만큼 쉬는 대신 더 많은 일을 벌였다고 한다.
 
